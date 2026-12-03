@@ -4,36 +4,27 @@
 
 本项目为独立维护的非官方分类整理。
 
-## Demo 1.2.1
+## Demo 1.3.0
 
-这一版调整了题解间距、书写留白和目录表格，完善了打印册双面排版与电子版导航，题目没有增删。
+新增答案速查，点击题号可在习题与速查之间往返。题旁用「次」标出这道题还会用到的考点。卷号、原题号和原书页码统一按《大邮数学集》1.5.0 标注。
 
 - [工科数学分析更新说明](./docs/analysis/CHANGELOG.md)
 - [线性代数更新说明](./docs/linear-algebra/CHANGELOG.md)
 
 ## 资料下载
 
-| 科目 | 紧凑电子合册 | 留白电子合册 | 打印习题册 | 打印解析册 | 下载入口 |
-| --- | ---: | ---: | ---: | ---: | --- |
-| 工科数学分析 | 660 | 783 | 423 | 381 | [下载](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
-| 线性代数 | 262 | 297 | 124 | 188 | [下载](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
+| 科目 | 紧凑电子合册 | 留白电子合册 | 1.2.1 打印分册 |
+| --- | --- | --- | --- |
+| 工科数学分析 | [下载（785 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.0/analysis-demo-1.3.0-electronic.pdf) | [下载（906 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.0/analysis-demo-1.3.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
+| 线性代数 | [下载（264 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.0/linear-algebra-demo-1.3.0-electronic.pdf) | [下载（298 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.0/linear-algebra-demo-1.3.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
 
-表中数字为对应 PDF 的实际页数。每科四个文件，均为 Demo 1.2.1。
-
-- `electronic`：紧凑电子合册，便于阅读和批注。
-- `electronic-workbook`：留白电子合册，每道题后面留了书写空间。
-- `exercises-print`：打印习题册，同样留了书写空间。
-- `solutions-print`：打印解析册，与习题册按题号对应。
-
-两种电子版都有目录和书签，题目与解析、相关题与知识点之间都可以点击跳转。打印版两册之间靠页码对照，每个知识点下面都标着它在另一册里的页码；页码排在外侧，适合双面打印。
-
-工科数学分析按《工科数学分析基础》上下册编排，线性代数按《线性代数与几何》编排。题目以《大邮数学集》Release 1.4.3 为底本；工科数学分析新增的两套期中试卷，以及两科同步的勘误，来自 Release 1.5.0。
+工科数学分析按《工科数学分析基础》上下册编排，线性代数按《线性代数与几何》编排。紧凑版适合阅读，留白版在题后留有书写空间。
 
 ## 来源与说明
 
 原作是由 [fa_555](https://github.com/FA555) 及各位贡献者编辑的 [《大邮数学集》](https://github.com/ArtveFlinaInBupt/bump-archive)。感谢原编者、贡献者与赞助者的工作和支持。
 
-本项目在原作基础上按知识点重新分类，把习题和解析编成合册，并补写了解析。解析由 AI（ChatGPT 6.1 Sol 和 Claude Opus 5.5）生成，请结合教材和自己的推导核对。
+本项目在原作基础上按知识点重新分类，把习题和解析编成合册，并补写了解析。详解编写中使用了 AI 工具，请结合教材和自己的推导核对。
 
 本项目沿用原作的版权口径：依法有权授权的新增原创排版、分类编排及文字说明，以及补充解析中可由整理者授权的原创内容，采用[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)许可。原作已有许可继续按其原有范围和条件适用。
 
