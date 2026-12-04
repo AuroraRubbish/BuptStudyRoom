@@ -4,9 +4,9 @@
 
 本项目为独立维护的非官方分类整理。
 
-## Demo 1.3.0
+## Demo 1.3.1
 
-新增答案速查，点击题号可在习题与速查之间往返。题旁用「次」标出这道题还会用到的考点。卷号、原题号和原书页码统一按《大邮数学集》1.5.0 标注。
+考点单独编号，各章按原卷统计考频，同一张卷的同一考点只计一次。答案速查改为先读完左栏，再读右栏。留白版调整了页底的书写空间。
 
 - [工科数学分析更新说明](./docs/analysis/CHANGELOG.md)
 - [线性代数更新说明](./docs/linear-algebra/CHANGELOG.md)
@@ -15,8 +15,8 @@
 
 | 科目 | 紧凑电子合册 | 留白电子合册 | 1.2.1 打印分册 |
 | --- | --- | --- | --- |
-| 工科数学分析 | [下载（785 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.0/analysis-demo-1.3.0-electronic.pdf) | [下载（906 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.0/analysis-demo-1.3.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
-| 线性代数 | [下载（264 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.0/linear-algebra-demo-1.3.0-electronic.pdf) | [下载（298 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.0/linear-algebra-demo-1.3.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
+| 工科数学分析 | [下载（824 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.1/analysis-demo-1.3.1-electronic.pdf) | [下载（971 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.1/analysis-demo-1.3.1-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
+| 线性代数 | [下载（268 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.1/linear-algebra-demo-1.3.1-electronic.pdf) | [下载（308 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.1/linear-algebra-demo-1.3.1-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
 
 工科数学分析按《工科数学分析基础》上下册编排，线性代数按《线性代数与几何》编排。紧凑版适合阅读，留白版在题后留有书写空间。
 
