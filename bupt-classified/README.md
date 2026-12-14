@@ -4,9 +4,11 @@
 
 本项目为独立维护的非官方分类整理。
 
-## Demo 1.3.1
+## Demo 1.4.0
 
-考点单独编号，各章按原卷统计考频，同一张卷的同一考点只计一次。答案速查改为先读完左栏，再读右栏。留白版调整了页底的书写空间。
+工科数学分析重编为 7 章 57 节，线性代数重编为 9 章 37 节。每节从第 1 题起编号，同类题集中排列。章首可查主考点考频，书后可按考点查找习题和对应解法。
+
+**旧版批注请保留在原文件中。** 新版题号和页码有变化，迁移笔记时请核对原卷和题干。
 
 - [工科数学分析更新说明](./docs/analysis/CHANGELOG.md)
 - [线性代数更新说明](./docs/linear-algebra/CHANGELOG.md)
@@ -15,10 +17,12 @@
 
 | 科目 | 紧凑电子合册 | 留白电子合册 | 1.2.1 打印分册 |
 | --- | --- | --- | --- |
-| 工科数学分析 | [下载（824 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.1/analysis-demo-1.3.1-electronic.pdf) | [下载（971 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.3.1/analysis-demo-1.3.1-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
-| 线性代数 | [下载（268 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.1/linear-algebra-demo-1.3.1-electronic.pdf) | [下载（308 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.3.1/linear-algebra-demo-1.3.1-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
+| 工科数学分析 | [下载（1023 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.4.0/analysis-demo-1.4.0-electronic.pdf) | [下载（1347 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.4.0/analysis-demo-1.4.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
+| 线性代数 | [下载（286 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.4.0/linear-algebra-demo-1.4.0-electronic.pdf) | [下载（377 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.4.0/linear-algebra-demo-1.4.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
 
 工科数学分析按《工科数学分析基础》上下册编排，线性代数按《线性代数与几何》编排。紧凑版适合阅读，留白版在题后留有书写空间。
+
+Goodnotes 网页版支持跳到目标页，不保证页内精准定位。到页后请按题号查找。
 
 ## 来源与说明
 
