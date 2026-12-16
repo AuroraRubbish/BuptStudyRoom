@@ -4,11 +4,11 @@
 
 本项目为独立维护的非官方分类整理。
 
-## Demo 1.4.0
+## Demo 1.4.2
 
-工科数学分析重编为 7 章 57 节，线性代数重编为 9 章 37 节。每节从第 1 题起编号，同类题集中排列。章首可查主考点考频，书后可按考点查找习题和对应解法。
+本次修订细分多解题的次考点，调整跨章考频，整理分式与矩阵的排版。两科附录按正文顺序编排，共新增 15 项常用工具，可从公式跳到相应例题的解法。
 
-**旧版批注请保留在原文件中。** 新版题号和页码有变化，迁移笔记时请核对原卷和题干。
+**旧版批注请保留在原文件中。** 题号和习题书写区沿用 Demo 1.4.1，部分速查、详解和索引页码有变化。迁移笔记时请核对原卷和题干。
 
 - [工科数学分析更新说明](./docs/analysis/CHANGELOG.md)
 - [线性代数更新说明](./docs/linear-algebra/CHANGELOG.md)
@@ -17,8 +17,8 @@
 
 | 科目 | 紧凑电子合册 | 留白电子合册 | 1.2.1 打印分册 |
 | --- | --- | --- | --- |
-| 工科数学分析 | [下载（1023 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.4.0/analysis-demo-1.4.0-electronic.pdf) | [下载（1347 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.4.0/analysis-demo-1.4.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
-| 线性代数 | [下载（286 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.4.0/linear-algebra-demo-1.4.0-electronic.pdf) | [下载（377 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.4.0/linear-algebra-demo-1.4.0-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
+| 工科数学分析 | [下载（999 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.4.2/analysis-demo-1.4.2-electronic.pdf) | [下载（1326 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/analysis-demo-1.4.2/analysis-demo-1.4.2-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/analysis-demo-1.2.1) |
+| 线性代数 | [下载（278 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.4.2/linear-algebra-demo-1.4.2-electronic.pdf) | [下载（369 页）](https://github.com/AuroraRubbish/BuptStudyRoom/releases/download/linear-algebra-demo-1.4.2/linear-algebra-demo-1.4.2-electronic-workbook.pdf) | [历史版本](https://github.com/AuroraRubbish/BuptStudyRoom/releases/tag/linear-algebra-demo-1.2.1) |
 
 工科数学分析按《工科数学分析基础》上下册编排，线性代数按《线性代数与几何》编排。紧凑版适合阅读，留白版在题后留有书写空间。
 
